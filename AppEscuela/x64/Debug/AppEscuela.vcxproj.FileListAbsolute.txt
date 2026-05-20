@@ -1,0 +1,12 @@
+C:\Users\acama\source\repos\AppEscuela\AppEscuela\x64\Debug\AppEscuela.vcxproj.AssemblyReference.cache
+C:\Users\acama\source\repos\AppEscuela\AppEscuela\x64\Debug\AppEscuela.mainForm.resources
+C:\Users\acama\source\repos\AppEscuela\AppEscuela\x64\Debug\AppEscuela.vcxproj.GenerateResource.cache
+C:\Users\acama\source\repos\AppEscuela\AppEscuela\x64\Debug\AppEscuela.estudianteForm.resources
+C:\Users\acama\source\repos\AppEscuela\AppEscuela\x64\Debug\AppEscuela.matriculaForm.resources
+C:\Users\acama\source\repos\AppEscuela\AppEscuela\x64\Debug\AppEscuela.menuForm.resources
+C:\Users\Usuario\Downloads\AppEscuela\AppEscuela\AppEscuela\x64\Debug\AppEscuela.vcxproj.AssemblyReference.cache
+C:\Users\Usuario\Downloads\AppEscuela\AppEscuela\AppEscuela\x64\Debug\AppEscuela.estudianteForm.resources
+C:\Users\Usuario\Downloads\AppEscuela\AppEscuela\AppEscuela\x64\Debug\AppEscuela.mainForm.resources
+C:\Users\Usuario\Downloads\AppEscuela\AppEscuela\AppEscuela\x64\Debug\AppEscuela.matriculaForm.resources
+C:\Users\Usuario\Downloads\AppEscuela\AppEscuela\AppEscuela\x64\Debug\AppEscuela.menuForm.resources
+C:\Users\Usuario\Downloads\AppEscuela\AppEscuela\AppEscuela\x64\Debug\AppEscuela.vcxproj.GenerateResource.cache
